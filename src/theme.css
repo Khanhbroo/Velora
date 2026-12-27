@@ -1,0 +1,26 @@
+@theme {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-p1: #00ffa3;
+  --color-p2: #b8ffe5;
+  --color-p3: #fabf40;
+  --color-p4: #f5fcfa;
+  --color-p5: #f0faf7;
+
+  --color-s1: #051211;
+  --color-s2: #081a17;
+  --color-s3: #05241f;
+  --color-s4: #6ef5c7;
+  --color-s5: #16302b;
+
+  --radius-half: 50%;
+  --z-index-2: 2;
+  --z-index-4: 4;
+
+  --spacing-330: 330px;
+  --spacing-960: 960px;
+  --spacing-1180: 1180px;
+  --spacing-1230: 1230px;
+}

@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "./theme.css";
+
+@layer base {
+  html {
+    @apply bg-s1 scroll-smooth;
+  }
+
+  body {
+    @apply font-sans text-[16px] tracking-[-0.01em] text-p5 antialiased;
+  }
+
+  a {
+    @apply no-underline;
+  }
+
+  img {
+    @apply block max-w-full;
+  }
+
+  button {
+    @apply bg-none cursor-pointer;
+  }
+}
+
+@utility h-num {
+  @apply font-mono text-[72px] font-bold leading-21;
+}
+
+@utility h1 {
+  @apply font-display text-[84px] font-bold leading-[86px] tracking-[-0.02em] text-p4;
+}
+
+@utility h2 {
+  @apply font-display text-[64px] font-bold leading-16 tracking-[-0.02em] text-p4;
+}
+
+@utility h3 {
+  @apply font-display text-[48px] font-semibold leading-14 tracking-[-0.02em] text-p4;
+}
+
+@utility h4 {
+  @apply font-display text-[40px] font-semibold leading-13 text-p4;
+}
+
+@utility h5 {
+  @apply font-display text-[32px] font-semibold leading-10 text-p4;
+}
+
+@utility h6 {
+  @apply font-display text-[24px] font-medium leading-9 text-p4;
+}
+
+@utility body-1 {
+  @apply font-sans text-[20px] font-medium leading-8 tracking-[-0.01em] text-p5;
+}
+
+@utility body-2 {
+  @apply font-sans text-[18px] font-semibold leading-8 text-p5;
+}
+
+@utility body-3 {
+  @apply font-sans text-[16px] leading-7 tracking-[0.01em] text-p5;
+}
+
+@utility base {
+  @apply font-sans text-[16px] font-medium leading-6;
+}
+
+@utility base-bold {
+  @apply font-display text-[14px] font-bold leading-6 tracking-[0.14em];
+}
+
+@utility base-small {
+  @apply font-display text-[13px] font-bold leading-4.5 tracking-[0.14em];
+}
+
+@utility small-1 {
+  @apply font-mono text-[14px] font-medium leading-4.5 tracking-[0.08em];
+}
+
+@utility small-2 {
+  @apply font-mono text-[12px] font-bold leading-4 tracking-[0.32em];
+}
+
+@utility small-compact {
+  @apply font-mono text-[12px] font-semibold leading-4.5 tracking-[0.06em];
+}
+
+@utility g-glass {
+  background: linear-gradient(132deg, rgba(8, 26, 23, 0.54) 0%, rgba(5, 36, 31, 0.48) 36%, rgba(5, 18, 17, 0.66) 71%);
+}
+
+@utility g-cta {
+  background: linear-gradient(161deg, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0.006) 71%);
+}
+
+@utility g-tint {
+  background: linear-gradient(to bottom, rgba(110, 245, 199, 0.09), transparent);
+}
+
+@utility g-glow {
+  background: linear-gradient(to right, transparent, #00ffa3, transparent);
+}
+
+@utility g-glow-soft {
+  background: linear-gradient(to right, transparent, #b8ffe5, transparent);
+}
+
+@layer components {
+  .container {
+    @apply mx-auto max-w-[1180px] px-16 max-xl:px-10 max-lg:px-6 max-sm:px-4;
+  }
+
+  .caption {
+    @apply small-2 mb-5 uppercase text-p3;
+  }
+
+  .nav-pill {
+    @apply flex h-16 items-center justify-between rounded-[32px] border-[1.2px] border-white/36 bg-white/5 px-9 backdrop-blur-md;
+  }
+
+  .nav-link {
+    @apply base-small text-p4 uppercase transition-colors duration-300 hover:text-p1;
+  }
+
+  .nav-dot {
+    @apply size-1.5 rounded-full bg-p1/70 max-lg:hidden;
+  }
+
+  .cta-btn {
+    @apply g-cta relative flex h-[62px] w-[236px] items-center gap-3.5 overflow-hidden rounded-2xl border-[1.5px] border-white/42 px-4 transition-all duration-300 hover:border-p1/60;
+  }
+
+  .cta-icon {
+    @apply flex size-10 items-center justify-center rounded-xl border border-white/24 bg-white/9;
+  }
+
+  .glass-shell {
+    @apply g-glass overflow-hidden rounded-[42px] border-[1.5px] border-white/45 shadow-[0_20px_42px_rgba(0,0,0,0.38)];
+  }
+
+  .glow-top {
+    @apply before:g-glow-soft before:absolute before:top-0 before:left-1/4 before:h-[1.5px] before:w-1/2 before:opacity-0 before:transition-opacity before:duration-500 before:content-[''] hover:before:opacity-100;
+  }
+
+  .glow-bottom {
+    @apply after:g-glow after:absolute after:bottom-0 after:left-4 after:h-[1.5px] after:w-2/5 after:opacity-0 after:transition-opacity after:duration-500 after:content-[''] hover:after:opacity-100;
+  }
+
+  .scroll-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scroll-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
